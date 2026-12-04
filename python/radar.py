@@ -1,5 +1,5 @@
 from math import radians
-from comunicao import DISTANCIA_MAX
+from python.comunicacao import DISTANCIA_MAX
 
 def configurar(ax, titulo = 'Radar 180º'):
     ax.set_title(titulo, pad = 20)

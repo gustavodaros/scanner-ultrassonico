@@ -1,5 +1,5 @@
 import matplotlib.pyplot as plt
-from comunicao import abrir_porta, interpretar
+from python.comunicacao import abrir_porta, interpretar
 from radar import desenhar_radar
 
 def iniciar(porta):
